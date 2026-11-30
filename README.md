@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0713-subarray-product-less-than-k](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0713-subarray-product-less-than-k) |
 ## Prefix Sum
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/dev-amitgautam/leetcode-practice/tree/master/1208-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1320-remove-all-adjacent-duplicates-in-string-ii](https://github.com/dev-amitgautam/leetcode-practice/tree/master/1320-remove-all-adjacent-duplicates-in-string-ii) |
 | [4104-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/dev-amitgautam/leetcode-practice/tree/master/4104-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
 | [3139-subarrays-distinct-element-sum-of-squares-ii](https://github.com/dev-amitgautam/leetcode-practice/tree/master/3139-subarrays-distinct-element-sum-of-squares-ii) |
 | [4105-smallest-unique-subarray](https://github.com/dev-amitgautam/leetcode-practice/tree/master/4105-smallest-unique-subarray) |
