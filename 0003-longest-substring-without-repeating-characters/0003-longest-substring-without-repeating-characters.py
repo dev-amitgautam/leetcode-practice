@@ -1,6 +1,7 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
         seen = {}
+
         low = 0
         res = 0
 
@@ -10,9 +11,9 @@ class Solution:
 
                 if seen[s[low]] == 0:
                     del seen[s[low]]
+
                 low += 1
-            
-            seen[s[high]] = seen.get(s[high], 0) + 1
+            seen[s[high]] = seen.get(s[high],0) + 1
             res = max(res, high - low + 1)
 
         return res
