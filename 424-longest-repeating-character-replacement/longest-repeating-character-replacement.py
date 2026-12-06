@@ -16,18 +16,20 @@ class Solution(object):
             return max(arr)
 
         for high in range(len(s)):
-            arr[ord(s[high])] = arr[ord(s[high])] + 1
+            idx = ord(s[high])
+            arr[idx] += 1
+            maxChar = max(maxChar, arr[idx])
 
-            maxChar = find()
             l = high - low + 1
             diff = l - maxChar
 
             while diff > k:
-                arr[ord(s[low])] = arr[ord(s[low])] - 1
+                idx = ord(s[low])
+                arr[idx] -= 1
+                maxChar = max(maxChar, arr[idx])
                 low += 1
 
                 l = high - low + 1
-                maxChar = find()
                 diff = l - maxChar
             
             res = max(res, high - low + 1)
