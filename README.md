@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0141-linked-list-cycle](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0202-happy-number) |
 | [0567-permutation-in-string](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0567-permutation-in-string) |
 | [1019-squares-of-a-sorted-array](https://github.com/dev-amitgautam/leetcode-practice/tree/master/1019-squares-of-a-sorted-array) |
 ## Sorting
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0076-minimum-window-substring](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0202-happy-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0567-permutation-in-string) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0202-happy-number) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/dev-amitgautam/leetcode-practice/tree/master/4084-maximize-sum-of-squares-of-digits) |
 ## Greedy
 |  |
@@ -152,4 +155,5 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0141-linked-list-cycle](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
