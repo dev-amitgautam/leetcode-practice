@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0083-remove-duplicates-from-sorted-list](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0142-linked-list-cycle-ii) |
+| [0908-middle-of-the-linked-list](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0908-middle-of-the-linked-list) |
 ## Array
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0202-happy-number](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0567-permutation-in-string](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0567-permutation-in-string) |
+| [0908-middle-of-the-linked-list](https://github.com/dev-amitgautam/leetcode-practice/tree/master/0908-middle-of-the-linked-list) |
 | [1019-squares-of-a-sorted-array](https://github.com/dev-amitgautam/leetcode-practice/tree/master/1019-squares-of-a-sorted-array) |
 ## Sorting
 |  |
